@@ -1,0 +1,77 @@
+/* center page */
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+/* main box */
+.calculator {
+  width: 350px;
+  margin: 80px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* display */
+.display {
+  width: 90%;
+  height: 50px;
+  font-size: 22px;
+  margin-bottom: 15px;
+  padding: 10px;
+  text-align: right;
+  border: 1px solid #691f1f;
+  border-radius: 8px;
+}
+
+/* button grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin: 0px 10px;
+  /* width: 20%; */
+}
+
+/* all buttons */
+button {
+  padding: 12px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #798c9e;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #dee2e6;
+}
+
+/* special buttons */
+.operator {
+  background: #74c0fc;
+  color: white;
+}
+
+.equal {
+  background: #51cf66;
+  color: white;
+}
+
+.clear {
+  background: #ff6b6b;
+  color: white;
+}
+
+/* scientific section */
+.scientific {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
